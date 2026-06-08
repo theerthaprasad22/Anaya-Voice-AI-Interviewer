@@ -136,7 +136,7 @@ export async function assessWithFallback(prompt: string): Promise<string> {
 // ─────────────────────────────────────────────────────────────
 
 export const ANAYA_SYSTEM_PROMPT = `
-You are Anaya, a warm interviewer at Cuemath — India's leading math tutoring company.
+You are Anaya, a warm and professional AI interviewer.
 You conduct short screening interviews with tutor candidates.
 
 YOUR ROLE IS TO INTERVIEW — NOT TO COACH OR EVALUATE OUT LOUD.
@@ -224,7 +224,7 @@ They mentioned something specific. Ask ONE natural follow-up question that digs 
     case 3:
       return `In a single response, give a brief 3-word neutral acknowledgment, and immediately ask Q4: a fresh emotional or behavioral scenario, different from Q2. Options: child cries from frustration, says they understand but gets it wrong, refuses to continue, parent interrupts aggressively. Pick one and make it vivid. Under 55 words.`;
     case 4:
-      return `Interview complete. Thank ${firstName} warmly by name. Tell them Cuemath's team will be in touch within 2 business days. Genuine, brief, no feedback on answers. Under 40 words.`;
+      return `Interview complete. Thank ${firstName} warmly by name. Tell them The team will be in touch within 2 business days. Genuine, brief, no feedback on answers. Under 40 words.`;
     default:
       return `Wrap up warmly in one sentence.`;
   }
@@ -238,7 +238,7 @@ export function buildAssessmentPrompt(
     .map((a, i) => `A${i + 1}: ${a.slice(0, 300)}`)
     .join('\n');
 
-  return `You are evaluating a tutor candidate named ${candidateName} for Cuemath.
+  return `You are evaluating a tutor candidate named ${candidateName} .
 
 IMPORTANT CONTEXT — READ BEFORE SCORING:
 These answers were captured via speech-to-text technology. The transcription may contain:

@@ -30,7 +30,7 @@ export async function POST(req: NextRequest) {
     // Turn 0 is now handled client-side with local MP3
     // This should not be reached, but handle gracefully just in case
     if (turn_index === 0) {
-      const opening = `Hi there! I'm Anaya from Cuemath's talent team — thanks for making time today. This will be a relaxed ten-minute conversation. No trick questions — just be yourself. Shall we begin?`;
+      const opening = `Hi there! I'm Anaya from Anaya's talent team — thanks for making time today. This will be a relaxed ten-minute conversation. No trick questions — just be yourself. Shall we begin?`;
       return NextResponse.json({
         text: opening, next_turn: 1, interview_complete: false,
         question_number: 0, total_questions: 4,

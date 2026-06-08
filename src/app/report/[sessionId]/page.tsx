@@ -209,7 +209,7 @@ export default function ReportPage() {
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontWeight: 800, fontSize: 12, color: '#0a0a0f',
           }}>C</div>
-          <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em' }}>CUEMATH</span>
+          <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em' }}>ANAYA</span>
         </div>
         <div style={{ display: 'flex', gap: 10 }}>
           <button onClick={downloadPDF} className="btn-ghost"
@@ -408,7 +408,7 @@ export default function ReportPage() {
             Thank you for your time
           </h2>
           <p style={{ fontSize: 14, color: 'var(--white-40)', lineHeight: 1.7, maxWidth: 420, margin: '0 auto' }}>
-            The Cuemath team will review your interview and be in touch within 2 business days.
+            The Anaya team will review your interview and be in touch within 2 business days.
             We appreciate you sharing your teaching philosophy with us.
           </p>
         </div>

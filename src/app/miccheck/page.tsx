@@ -118,7 +118,7 @@ function MicCheckContent() {
           display: 'flex', alignItems: 'center', justifyContent: 'center',
           fontWeight: 800, fontSize: 12, color: '#0a0a0f',
         }}>C</div>
-        <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em' }}>CUEMATH</span>
+        <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em' }}>ANAYA</span>
       </header>
 
       <main style={{

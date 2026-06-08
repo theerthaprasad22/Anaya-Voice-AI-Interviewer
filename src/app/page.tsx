@@ -163,7 +163,7 @@ export default function OnboardingPage() {
             fontWeight: 800, fontSize: 14, color: '#0a0a0f',
           }}>C</div>
           <span style={{ fontWeight: 600, fontSize: 15, letterSpacing: '0.08em', color: 'var(--white)' }}>
-            CUEMATH
+            ANAYA
           </span>
         </div>
         <span style={{
@@ -219,7 +219,7 @@ export default function OnboardingPage() {
                 letterSpacing: '0.2em', color: 'var(--gold)',
                 textTransform: 'uppercase', marginBottom: 20,
               }}>
-                Cuemath · Talent Team
+                Anaya · Talent Team
               </span>
 
               <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 28 }}>

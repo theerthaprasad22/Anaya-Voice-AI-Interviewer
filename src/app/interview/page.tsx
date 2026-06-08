@@ -223,7 +223,7 @@ function InterviewContent() {
       try {
         // ── Turn 0: play local MP3, no API call ──
         if (currentTurn === 0) {
-          const openingText = `Hi there! I'm Anaya from Cuemath's talent team — thanks so much for making time today. This will be a relaxed ten-minute conversation just a change to get to know you better. No trick questions — just be yourself. Shall we begin?`;
+          const openingText = `Hi there! I'm Anaya from Anaya's talent team — thanks so much for making time today. This will be a relaxed ten-minute conversation just a change to get to know you better. No trick questions — just be yourself. Shall we begin?`;
 
           setTranscript([{ role: 'anaya', text: openingText, timestamp: Date.now() }]);
           setTurnIndex(1);
@@ -490,7 +490,7 @@ function InterviewContent() {
             fontWeight: 800, fontSize: 12, color: '#0a0a0f',
           }}>C</div>
           <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em', color: 'var(--white)' }}>
-            CUEMATH
+            ANAYA
           </span>
         </div>
 
@@ -535,7 +535,7 @@ function InterviewContent() {
             }}>🌸</div>
             <div style={{ flex: 1 }}>
               <p style={{ fontWeight: 600, fontSize: 14, color: 'var(--white)' }}>Anaya</p>
-              <p style={{ fontSize: 12, color: 'var(--white-40)' }}>Cuemath Talent Team</p>
+              <p style={{ fontSize: 12, color: 'var(--white-40)' }}>Anaya Talent Team</p>
             </div>
             {isAnayaActive && (
               <div style={{

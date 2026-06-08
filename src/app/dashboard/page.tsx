@@ -80,7 +80,7 @@ export default function DashboardPage() {
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontWeight: 800, fontSize: 12, color: '#0a0a0f',
           }}>C</div>
-          <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em' }}>CUEMATH</span>
+          <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '0.08em' }}>ANAYA</span>
           <span style={{ fontSize: 12, color: 'var(--white-40)', marginLeft: 4 }}>/ HR Dashboard</span>
         </div>
         <button onClick={() => router.push('/')} className="btn-gold"
